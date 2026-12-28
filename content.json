@@ -989,7 +989,7 @@
         "Fire TV",
         "Jellyfin"
       ],
-      "note": "First public release: tested on Fire TV Stick 4K Max and Sony BRAVIA, with Jellyfin 12.",
+      "note": "Version 2.0, new interface: tested on TCL C8L, with Jellyfin 12.",
       "repo": "https://github.com/Gionnio/platea",
       "download": "https://github.com/Gionnio/platea/releases/latest",
       "brew": "",
