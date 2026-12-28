@@ -1050,56 +1050,56 @@
             "visible": true,
             "title": "How it works",
             "image": "assets/shots/platea-movie.jpg",
-            "caption": "Fire TV Stick 4K Max, movie page (Italian interface). The technical sheet says how the file will be served before you press Play.",
+            "caption": "TCL C8L, movie page (Italian interface). The green badge says how the file will be served before you press Play.",
             "numbered": true,
             "notes": [
               {
                 "kind": "circle",
-                "x": 37,
-                "y": 49,
-                "w": 20,
-                "h": 8,
+                "x": 11.3,
+                "y": 24.2,
+                "w": 16,
+                "h": 7,
                 "side": "auto",
                 "color": "green",
-                "text": "Direct play with Dolby Vision: no remux, no conversion.",
-                "lx": 121,
-                "ly": 30
+                "text": "Direct play: no remux, no conversion.",
+                "lx": -21,
+                "ly": 20
               },
               {
                 "kind": "circle",
-                "x": 26,
-                "y": 57,
-                "w": 44,
-                "h": 22,
+                "x": 81.4,
+                "y": 75,
+                "w": 30,
+                "h": 32,
                 "side": "auto",
                 "color": "yellow",
                 "text": "Video, HDR, audio, subtitles and file, read from the server.",
-                "lx": -21,
-                "ly": 57
+                "lx": 121,
+                "ly": 74
               },
               {
                 "kind": "arrow",
-                "x": 24.5,
-                "y": 39,
+                "x": 24.4,
+                "y": 47,
                 "w": 12,
                 "h": 10,
                 "side": "auto",
                 "color": "blue",
                 "text": "Audio and subtitles, remembered per title and per series.",
                 "lx": -21,
-                "ly": 30
+                "ly": 47
               },
               {
                 "kind": "arrow",
-                "x": 50,
-                "y": 87,
+                "x": 35,
+                "y": 73,
                 "w": 12,
                 "h": 12,
                 "side": "auto",
                 "color": "red",
                 "text": "Cast: every person opens their titles in your library.",
-                "lx": 121,
-                "ly": 86
+                "lx": -21,
+                "ly": 76
               }
             ]
           },
@@ -1108,7 +1108,7 @@
             "visible": true,
             "title": "",
             "image": "assets/shots/platea.jpg",
-            "caption": "Home: a featured title, then Continue watching and the latest additions.",
+            "caption": "Home: the title under the cursor opens into a wide card, with the next row below.",
             "frame": "plain"
           },
           {
@@ -1116,7 +1116,7 @@
             "visible": true,
             "title": "",
             "image": "assets/shots/platea-movies.jpg",
-            "caption": "Library: filters, genres and sorting, watched titles marked.",
+            "caption": "Library: letter index, filters, genres and sorting, with the selected title on top.",
             "frame": "plain"
           },
           {
@@ -1124,7 +1124,7 @@
             "visible": true,
             "title": "",
             "image": "assets/shots/platea-series.jpg",
-            "caption": "Series page: seasons, episodes, the theme song from Jellyfin.",
+            "caption": "Series page: all the episodes in one row across seasons, and the theme song from Jellyfin.",
             "frame": "plain"
           },
           {
