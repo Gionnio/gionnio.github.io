@@ -789,13 +789,13 @@
       "color": "#D0566C",
       "color2": "#5A1A2A",
       "tagline": "Your TV, finally calm.",
-      "description": "A tvOS-style home screen for Android TV, Google TV and Fire TV: six apps in a dock, no ads, no sponsored rows, no internet access. Around 100 KB.",
+      "description": "A calm home screen for Android TV, Google TV and Fire TV: six apps in a dock, one colour for everything, no ads, no sponsored rows. About 220 KB.",
       "tags": [
         "Java",
         "Android TV",
         "Fire TV"
       ],
-      "note": "Early release: tested on Sony BRAVIA, TCL and Fire TV Stick 4K Max.",
+      "note": "Version 0.9, new look: tested on TCL C8L. Earlier versions also on Sony BRAVIA, Strong Leap Nova and Fire TV Stick 4K Max.",
       "repo": "https://github.com/Gionnio/platea-home",
       "download": "https://github.com/Gionnio/platea-home/releases",
       "brew": "",
@@ -810,7 +810,7 @@
             "type": "quote",
             "visible": true,
             "title": "// why I made it",
-            "text": "My TVs opened on rows of ads and things I never asked for. I wanted the calm of an Apple TV home screen, so I tried theming other launchers first. None of them came close, so I made my own: small, offline, and quiet."
+            "text": "My TVs opened on rows of ads and things I never asked for. I wanted a home screen that was simply calm, so I tried theming other launchers first. None of them came close, so I made my own: small, light, and quiet."
           },
           {
             "type": "features",
@@ -819,31 +819,39 @@
             "items": [
               {
                 "title": "A real top shelf",
-                "text": "The focused app's category, name and one line about it, big and readable from the couch."
+                "text": "The focused app's category, name and one line about it, big and readable from the couch, next to the time in a flower."
               },
               {
                 "title": "Six apps in the dock",
-                "text": "Hold OK to move, add, replace, hide an app or open its info. One dimmed row below, then All apps."
+                "text": "Hold OK to move, add, replace or hide an app, or put it in a folder. The other apps are round icons below, then All apps."
+              },
+              {
+                "title": "Your colour",
+                "text": "Sage, Ocean, Coral, Amethyst or Graphite, dark, light, or light only by day. Home can also take the colour of the app in focus."
+              },
+              {
+                "title": "Resume from Platea",
+                "text": "With Platea, my Jellyfin client, what you were watching is on Home, one press away."
+              },
+              {
+                "title": "Scenes",
+                "text": "Up to four, set in the config: movie night, game, Blu-ray. One press opens the app or switches to the right HDMI input."
               },
               {
                 "title": "Quick settings",
-                "text": "Picture, sound, network, inputs and the volume bar in a side panel, without leaving Home."
-              },
-              {
-                "title": "Inputs that know their devices",
-                "text": "Live TV and the HDMI ports, with the device names read over HDMI-CEC."
-              },
-              {
-                "title": "Three palettes",
-                "text": "Graphite, Night blue or Day, with reduced animations if you want them."
+                "text": "Picture, sound, network, inputs, Bluetooth and the volume bar in a side panel, without leaving Home."
               },
               {
                 "title": "Sipario",
-                "text": "A quiet screen saver: the time, a line and the date on black, moving a little every minute."
+                "text": "A quiet screen saver: the time in a flower and the date on black, moving a little every minute."
               },
               {
-                "title": "Offline and light",
-                "text": "No `INTERNET` permission, no libraries, no tracking. About 100 KB, around 35 MB of RAM."
+                "title": "Light and private",
+                "text": "No ads, no tracking, no libraries: it goes online only to look for its own updates. About 40 MB of RAM."
+              },
+              {
+                "title": "Updates itself",
+                "text": "Once a day it looks for a new version on GitHub, and one press installs it. Your dock and choices stay."
               },
               {
                 "title": "Fire TV too",
@@ -855,57 +863,69 @@
             "type": "annotated",
             "visible": true,
             "title": "How it works",
-            "image": "assets/shots/platea-home-firetv.jpg",
-            "caption": "Fire TV Stick 4K Max, Day palette. The interface follows the TV's language.",
+            "image": "assets/shots/platea-home-light.jpg",
+            "caption": "Light Coral. The interface follows the TV's language, English or Italian.",
             "numbered": true,
             "notes": [
               {
                 "kind": "circle",
                 "x": 20,
-                "y": 37,
+                "y": 29.5,
                 "w": 32,
-                "h": 26,
+                "h": 28,
                 "side": "auto",
                 "color": "yellow",
                 "text": "The top shelf names the focused app.",
                 "lx": -21,
-                "ly": 30
+                "ly": 24
               },
               {
                 "kind": "arrow",
-                "x": 42.5,
+                "x": 12,
                 "y": 66,
                 "w": 14,
                 "h": 14,
                 "side": "auto",
                 "color": "blue",
-                "text": "Six apps in the dock: focus lifts the tile.",
+                "text": "Six apps in the dock: the one in focus rounds off inside a ring.",
                 "lx": -21,
                 "ly": 66
               },
               {
                 "kind": "circle",
-                "x": 89,
+                "x": 87.3,
                 "y": 7.4,
-                "w": 14,
+                "w": 16,
                 "h": 10,
                 "side": "auto",
                 "color": "green",
-                "text": "Inputs, network and quick settings.",
+                "text": "Scenes, network and quick settings.",
                 "lx": 121,
                 "ly": 8
               },
               {
                 "kind": "arrow",
-                "x": 87.5,
-                "y": 90,
+                "x": 93,
+                "y": 43,
+                "w": 14,
+                "h": 14,
+                "side": "auto",
+                "color": "yellow",
+                "text": "The time in a flower, or what to resume on Platea.",
+                "lx": 121,
+                "ly": 46
+              },
+              {
+                "kind": "arrow",
+                "x": 70,
+                "y": 83,
                 "w": 13,
                 "h": 13,
                 "side": "auto",
                 "color": "red",
                 "text": "Every other app, one click away.",
                 "lx": 121,
-                "ly": 88
+                "ly": 86
               }
             ]
           },
@@ -913,8 +933,24 @@
             "type": "image",
             "visible": true,
             "title": "",
-            "image": "assets/shots/platea-home-menu.jpg",
-            "caption": "Hold OK on an app: Move, Remove from dock, Hide, App info.",
+            "image": "assets/shots/platea-home-quick.jpg",
+            "caption": "Quick settings, with your scenes and the volume bar.",
+            "frame": "plain"
+          },
+          {
+            "type": "image",
+            "visible": true,
+            "title": "",
+            "image": "assets/shots/platea-home-scenes.jpg",
+            "caption": "Scenes: one press gets the right input or app ready.",
+            "frame": "plain"
+          },
+          {
+            "type": "image",
+            "visible": true,
+            "title": "",
+            "image": "assets/shots/platea-home-settings.jpg",
+            "caption": "Launcher settings: five colours, light or dark.",
             "frame": "plain"
           },
           {
@@ -922,39 +958,7 @@
             "visible": true,
             "title": "",
             "image": "assets/shots/platea-home-move.jpg",
-            "caption": "Move: Left and Right to slide it, OK to drop it, Back to cancel.",
-            "frame": "plain"
-          },
-          {
-            "type": "image",
-            "visible": true,
-            "title": "",
-            "image": "assets/shots/platea-home-quick.jpg",
-            "caption": "Quick settings, with the volume bar.",
-            "frame": "plain"
-          },
-          {
-            "type": "image",
-            "visible": true,
-            "title": "",
-            "image": "assets/shots/platea-home-inputs.jpg",
-            "caption": "Inputs, with device names over HDMI-CEC (Sony BRAVIA, Graphite palette).",
-            "frame": "plain"
-          },
-          {
-            "type": "image",
-            "visible": true,
-            "title": "",
-            "image": "assets/shots/platea-home-palette.jpg",
-            "caption": "Launcher settings: three palettes, previewed before you pick one.",
-            "frame": "plain"
-          },
-          {
-            "type": "image",
-            "visible": true,
-            "title": "",
-            "image": "assets/shots/platea-home-apps.jpg",
-            "caption": "All apps, six per row. Dock apps have a dot.",
+            "caption": "Move, in Amethyst: Left and Right to slide it, OK to drop it, Back to cancel.",
             "frame": "plain"
           },
           {
@@ -969,7 +973,7 @@
             "type": "text",
             "visible": true,
             "title": "Get it",
-            "text": "Platea Home is installed over the network with `adb`: download `platea-home.apk` from the releases and follow the README, or open the repo in an AI coding agent and paste `PROMPT.md`. Undo is one command."
+            "text": "Platea Home is installed over the network with `adb`: download `platea-home.apk` from the releases and follow the README, or open the repo in an AI coding agent and paste `PROMPT.md`. Undo is one command. After that it updates itself."
           }
         ]
       }
